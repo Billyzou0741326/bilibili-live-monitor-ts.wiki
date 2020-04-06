@@ -23,6 +23,7 @@
 
 
 ### JSON返回值
+
 ```javascript
 {
     "ts": 1577224816,
@@ -86,6 +87,7 @@
 ```
 
 # app取key
+
 [Top](#目录)
 
 | name          | ps                                                        |
@@ -98,14 +100,22 @@
 
 
 ### data
-| key       | value                                     |
-|-----------|-------------------------------------------|
-| sid       | session id 取自 /api/oauth2/getKey        |
-| username  | 用户名                                    |
-| password  | rsa key 加密过的密码                      |
+
+| key           | value             |
+|---------------|-------------------|
+| appkey        | 参考常用项        |
+| build         | 参考常用项        |
+| channel       | 参考常用项        |
+| device        | 参考常用项        |
+| mobi_app      | 参考常用项        |
+| platform      | 参考常用项        |
+| statistics    | 参考常用项        |
+| ts            | 参考常用项        |
+| sign          | 参考常用项        |
 
 
 ### JSON返回值
+
 ```javascript
 {
     "ts": 1577225893,
@@ -137,6 +147,7 @@
 
 
 ### JSON返回值
+
 ```javascript
 {
     "ts": 1577308636,
