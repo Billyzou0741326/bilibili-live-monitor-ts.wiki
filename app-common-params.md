@@ -1,3 +1,19 @@
+## 5.58.0
+
+| key           | value                                                             |
+|---------------|-------------------------------------------------------------------|
+| appkey        | 1d8b6e7d45233436                                                  |
+| build         | 5580400                                                           |
+| channel       | bili                                                              |
+| device        | android                                                           |
+| mobi_app      | android                                                           |
+| platform      | android                                                           |
+| statistics    | {"appId":1,"platform":3,"version":"5.58.0","abtest":""}           |
+
+| key           | value                                                             |
+|---------------|-------------------------------------------------------------------|
+| User-Agent    | Mozilla/5.0 BiliDroid/5.55.1 (bbcallen@gmail.com)                 |
+
 ## 5.55.1
 
 | key           | value                                                             |
