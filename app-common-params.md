@@ -12,7 +12,7 @@
 
 | key           | value                                                             |
 |---------------|-------------------------------------------------------------------|
-| User-Agent    | Mozilla/5.0 BiliDroid/5.55.1 (bbcallen@gmail.com)                 |
+| User-Agent    | Mozilla/5.0 BiliDroid/5.58.0 (bbcallen@gmail.com)                 |
 
 ## 5.55.1
 
